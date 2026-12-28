@@ -2,11 +2,15 @@
 
 근무시간, 결재 건수, 안 읽은 메일, AI 사용량을 보여 주는 AXBIS 사내용 Windows 바탕화면 위젯입니다.
 
-**[AXOnDesk 0.9.6 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.6-beta.msi)**
+**[AXOnDesk 0.9.7 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.7-beta.msi)**
 
 받은 파일을 더블클릭해 설치하세요. 사용법은 설치한 뒤 위젯을 우클릭하고 **사용설명서**를 누르면 볼 수 있습니다.
 
 ## 새로워진 점
+
+### 0.9.7
+
+- 업데이트: 새 버전을 더 빨리 알려 줍니다. 자동 확인은 3시간마다 합니다.
 
 ### 0.9.6
 
