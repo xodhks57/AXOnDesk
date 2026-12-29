@@ -2,13 +2,17 @@
 
 근무시간, 결재 건수, 안 읽은 메일, AI 사용량을 보여 주는 AXBIS 사내용 Windows 바탕화면 위젯입니다.
 
-**[AXOnDesk 0.9.29 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.29-beta.msi)**
+**[AXOnDesk 0.9.30 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.30-beta.msi)**
 
 받은 파일을 더블클릭해 설치하세요. 사용법은 설치한 뒤 위젯을 우클릭하고 **사용설명서**를 누르면 볼 수 있습니다.
 
 Claude와 ChatGPT 사용량은 **Claude Code CLI**와 **Codex CLI**가 설치되어 있어야 나옵니다. 설치 방법은 사용설명서에 있습니다.
 
 ## 새로워진 점
+
+### 0.9.30
+
+- 세계 시계: 도시 대신 나라 이름을 보여 줍니다. 미국은 동부, 중부, 서부로 나누어 보여 주며, 기준 도시는 마우스를 올리면 나옵니다.
 
 ### 0.9.29
 
