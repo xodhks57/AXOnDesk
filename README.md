@@ -2,13 +2,18 @@
 
 근무시간, 결재 건수, 안 읽은 메일, AI 사용량을 보여 주는 AXBIS 사내용 Windows 바탕화면 위젯입니다.
 
-**[AXOnDesk 0.9.34 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.34-beta.msi)**
+**[AXOnDesk 0.9.35 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.35-beta.msi)**
 
 받은 파일을 더블클릭해 설치하세요. 사용법은 설치한 뒤 위젯을 우클릭하고 **사용설명서**를 누르면 볼 수 있습니다.
 
 Claude와 ChatGPT 사용량은 **Claude Code CLI**와 **Codex CLI**가 설치되어 있어야 나옵니다. 설치 방법은 사용설명서에 있습니다.
 
 ## 새로워진 점
+
+### 0.9.35 (2026-12-29)
+
+- 일일보고: 이번 주에 공수 합계가 100%가 아닌 날을 ‘공수 누락’으로 보여 줍니다.
+- 일일보고 근무일: 공휴일, 휴가, 반차, 휴일근무를 AXOnTime에서 읽습니다. 쉬는 날은 미작성으로 세지 않고, 휴일근무를 신청한 날은 셉니다.
 
 ### 0.9.34 (2026-12-29)
 
