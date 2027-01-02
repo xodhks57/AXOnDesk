@@ -2,13 +2,18 @@
 
 근무시간, 결재 건수, 안 읽은 메일, AI 사용량을 보여 주는 AXBIS 사내용 Windows 바탕화면 위젯입니다.
 
-**[AXOnDesk 0.9.51 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.51-beta.msi)**
+**[AXOnDesk 0.9.52 베타 내려받기](https://github.com/xodhks57/AXOnDesk/raw/main/AXOnDesk-0.9.52-beta.msi)**
 
 받은 파일을 더블클릭해 설치하세요. 사용법은 설치한 뒤 위젯을 우클릭하고 **사용설명서**를 누르면 볼 수 있습니다.
 
 Claude와 ChatGPT 사용량은 **Claude Code CLI**와 **Codex CLI**가 설치되어 있어야 나옵니다. 설치 방법은 사용설명서에 있습니다.
 
 ## 새로워진 점
+
+### 0.9.52 (2027-01-02)
+
+- 아마란스 로그인: 인터넷이 끊겼다가 연결된 뒤 로그인을 누르면 하얀 화면만 나오던 문제를 고쳤습니다.
+- 아마란스 로그인 유지: 인터넷이 불안정하거나 아마란스 서버가 잠깐 답하지 않을 때 로그인이 풀리지 않게 했습니다.
 
 ### 0.9.51 (2027-01-02)
 
